@@ -1,6 +1,8 @@
 "use client"
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { Input } from "../ui/input";
+import { faHeart } from "@fortawesome/free-solid-svg-icons";
 
 /*É usado esse eleento porque dentro desse componente vai ter interação do usuário*/
 
@@ -15,16 +17,17 @@ export const SigninForm = () =>{
 
     return (
         <>
-            <input
+            <Input
                 placeholder="Digitie seu email"
                 value={emailFild}
-                onChange={e => setEmailFild(e.target.value)}
-            />
-            <input
-                type="password"
+                onChange={t => setEmailFild(t)}
+            />         
+
+            <Input
                 placeholder="Digitie sua senha"
                 value={passwordFild}
-                onChange={e => setPasswordFild(e.target.value)}
+                onChange={t => setPasswordFild(t)}
+                password
             />
 
             <button onClick={handlerEnterClick}>Entrar</button>
