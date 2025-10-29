@@ -2,6 +2,7 @@ import { NavItem } from "@/components/nav/nav-item";
 import { NavLogout } from "@/components/nav/nav-logout";
 import { NavMyProfile } from "@/components/nav/nav-myprofile";
 import Logo from "@/components/ui/Logo";
+import { SearchInput } from "@/components/ui/searcch-input";
 import { faHouse, faUser } from "@fortawesome/free-solid-svg-icons";
 import { ReactNode } from "react";
 /*Ele vai receber o children porque ele vai ser a própria ágina que esta acessando */
@@ -35,8 +36,8 @@ export default function Layout ({ children }: Props) {
             <section className="flex-1 max-w-lg">
                 {children}
             </section>
-            <aside className="hidden lg:flex flex-col gap-6 stick top-0 h-fit w-96 px-8 py-6 border-l-2 border-gray-900">
-                Direita
+            <aside className="flex lg:flex flex-col gap-6 stick top-0 h-fit w-96 px-8 py-6 border-l-2 border-gray-900">
+                <SearchInput hideOnSearch />
             </aside>
         </main>
     );
